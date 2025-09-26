@@ -1,0 +1,11 @@
+{
+  "name": "blog-frontend",
+  "version": "0.0.1",
+  "private": true,
+  "scripts": {},
+  "dependencies": {
+    "@angular/material": "^15.0.0",
+    "@angular/cdk": "^15.0.0",
+    "@angular/animations": "^15.0.0"
+  }
+}
